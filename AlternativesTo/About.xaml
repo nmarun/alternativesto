@@ -1,0 +1,33 @@
+﻿<UserControl
+    x:Class="AlternativesTo.About"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:AlternativesTo"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Width="346" Background="#5387A7">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="140"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Button x:Name="backButton" Click="backClick" IsEnabled="True" 
+                    Style="{StaticResource BackButtonStyle}"/>
+            <TextBlock x:Name="pageTitle" Grid.Column="1" Text="About" 
+                       Style="{StaticResource PageHeaderTextStyle}" FontSize="40"/>
+        </Grid>
+        <StackPanel Margin="20,0,0,20" Orientation="Vertical" Grid.Row="1" Grid.ColumnSpan="2">
+            <TextBlock Text="All rights reserved. Reproduction in whole or in part without prior written permission from the developer of the application is prohibited."
+                       TextWrapping="Wrap" Style="{StaticResource BasicTextStyle}" Padding="0, 12, 0, 12" />
+            <HyperlinkButton Content="@nmarun53" Foreground="Blue" Click="LinkClick" Tag="http://twitter.com/#!/nmarun53"/>
+            <HyperlinkButton Content="Website: Photography &amp; Eye" Foreground="Blue" Click="LinkClick" Tag="http://www.arunmahendrakar.com" />
+            <HyperlinkButton Content="Blog: IBloggable Implemented" Foreground="Blue" Click="LinkClick" Tag="http://weblogs.asp.net/nmarun" />
+        </StackPanel>
+    </Grid>
+</UserControl>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="f7b323ea-3d7e-4684-8c6c-2956ca0b5cf4" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.ObjectModel.ObservableCollection`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>false</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://services.arunmahendrakar.com/AlternativeToService.svc?wsdl" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="AlternativeToService.xsd" MetadataType="Schema" ID="3ba20c26-1a3a-46f2-abc1-7ce14c275cd7" SourceId="1" SourceUrl="http://services.arunmahendrakar.com/AlternativeToService.svc?xsd=xsd2" />
+    <MetadataFile FileName="AlternativeToService.wsdl" MetadataType="Wsdl" ID="06c916f4-eb60-4c85-b942-e48d5612ec3f" SourceId="1" SourceUrl="http://services.arunmahendrakar.com/AlternativeToService.svc?wsdl" />
+    <MetadataFile FileName="AlternativeToService1.xsd" MetadataType="Schema" ID="b832c647-c79a-4aa5-a3ca-04b714a319fc" SourceId="1" SourceUrl="http://services.arunmahendrakar.com/AlternativeToService.svc?xsd=xsd0" />
+    <MetadataFile FileName="AlternativeToService2.xsd" MetadataType="Schema" ID="00ae9fb7-92c7-4657-b316-4ebc1659af7b" SourceId="1" SourceUrl="http://services.arunmahendrakar.com/AlternativeToService.svc?xsd=xsd1" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

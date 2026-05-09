@@ -1,0 +1,97 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AlternativesTo", "AlternativesTo\AlternativesTo.csproj", "{51BD97FF-F058-4FD5-B36B-00873B7D871C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AlternativesTo.ViewModel", "AlternativesTo.ViewModel\AlternativesTo.ViewModel.csproj", "{3E199228-D7B5-463C-B560-CD9747A5835A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AlternativesTo.Contracts", "AlternativesTo.Contracts\AlternativesTo.Contracts.csproj", "{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}"
+EndProject
+Global
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 4
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://nmarun.visualstudio.com/defaultcollection
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = AlternativesTo\\AlternativesTo.csproj
+		SccProjectName1 = AlternativesTo
+		SccLocalPath1 = AlternativesTo
+		SccProjectUniqueName2 = AlternativesTo.ViewModel\\AlternativesTo.ViewModel.csproj
+		SccProjectName2 = AlternativesTo.ViewModel
+		SccLocalPath2 = AlternativesTo.ViewModel
+		SccProjectUniqueName3 = AlternativesTo.Contracts\\AlternativesTo.Contracts.csproj
+		SccProjectName3 = AlternativesTo.Contracts
+		SccLocalPath3 = AlternativesTo.Contracts
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|ARM = Debug|ARM
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|ARM = Release|ARM
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|ARM.ActiveCfg = Debug|ARM
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|ARM.Build.0 = Debug|ARM
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|ARM.Deploy.0 = Debug|ARM
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|x64.ActiveCfg = Debug|x64
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|x64.Build.0 = Debug|x64
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|x64.Deploy.0 = Debug|x64
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|x86.ActiveCfg = Debug|x86
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|x86.Build.0 = Debug|x86
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Debug|x86.Deploy.0 = Debug|x86
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|ARM.ActiveCfg = Release|ARM
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|ARM.Build.0 = Release|ARM
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|ARM.Deploy.0 = Release|ARM
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|x64.ActiveCfg = Release|x64
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|x64.Build.0 = Release|x64
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|x64.Deploy.0 = Release|x64
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|x86.ActiveCfg = Release|x86
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|x86.Build.0 = Release|x86
+		{51BD97FF-F058-4FD5-B36B-00873B7D871C}.Release|x86.Deploy.0 = Release|x86
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Debug|ARM.ActiveCfg = Debug|ARM
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Debug|ARM.Build.0 = Debug|ARM
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Debug|x64.ActiveCfg = Debug|x64
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Debug|x64.Build.0 = Debug|x64
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Debug|x86.ActiveCfg = Debug|x86
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Debug|x86.Build.0 = Debug|x86
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Release|ARM.ActiveCfg = Release|ARM
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Release|ARM.Build.0 = Release|ARM
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Release|x64.ActiveCfg = Release|x64
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Release|x64.Build.0 = Release|x64
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Release|x86.ActiveCfg = Release|x86
+		{3E199228-D7B5-463C-B560-CD9747A5835A}.Release|x86.Build.0 = Release|x86
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Debug|ARM.ActiveCfg = Debug|ARM
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Debug|ARM.Build.0 = Debug|ARM
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Debug|x64.ActiveCfg = Debug|x64
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Debug|x64.Build.0 = Debug|x64
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Debug|x86.ActiveCfg = Debug|x86
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Debug|x86.Build.0 = Debug|x86
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Release|ARM.ActiveCfg = Release|ARM
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Release|ARM.Build.0 = Release|ARM
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Release|x64.ActiveCfg = Release|x64
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Release|x64.Build.0 = Release|x64
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Release|x86.ActiveCfg = Release|x86
+		{A343FC24-0B3F-4BF5-B9F2-2E5324DC26D0}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

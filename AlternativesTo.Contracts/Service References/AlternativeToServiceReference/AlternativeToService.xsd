@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/AlternativeToModel" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/AlternativeToModel" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="AlternativeToRequest">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="IsPopular" type="xs:boolean" />
+      <xs:element minOccurs="0" name="IsRecent" type="xs:boolean" />
+      <xs:element minOccurs="0" name="License" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Platform" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SoftwareName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AlternativeToRequest" nillable="true" type="tns:AlternativeToRequest" />
+  <xs:complexType name="AlternativeToResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AlternateSoftwares" nillable="true" type="tns:ArrayOfSoftwareDetail" />
+      <xs:element minOccurs="0" name="NoAlternateSoftwareFoundText" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AlternativeToResponse" nillable="true" type="tns:AlternativeToResponse" />
+  <xs:complexType name="ArrayOfSoftwareDetail">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SoftwareDetail" nillable="true" type="tns:SoftwareDetail" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSoftwareDetail" nillable="true" type="tns:ArrayOfSoftwareDetail" />
+  <xs:complexType name="SoftwareDetail">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AvailableOnPlatforms" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IconUrl" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="License" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ShortDescription" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Url" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="VoteCount" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SoftwareDetail" nillable="true" type="tns:SoftwareDetail" />
+</xs:schema>

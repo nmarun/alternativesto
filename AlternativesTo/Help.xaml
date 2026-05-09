@@ -1,0 +1,48 @@
+﻿<UserControl
+    x:Class="AlternativesTo.Help"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:AlternativesTo"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+    <Grid Width="346" Background="#5387A7">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="120"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Button x:Name="backButton" Click="backClick" IsEnabled="True" 
+                    Style="{StaticResource BackButtonStyle}"/>
+            <TextBlock x:Name="pageTitle" Grid.Column="1" Text="Help" 
+                       Style="{StaticResource PageHeaderTextStyle}" FontSize="40"/>
+        </Grid>
+        <ScrollViewer Style="{StaticResource VerticalScrollViewerStyle}" Grid.Row="1" Grid.ColumnSpan="2">
+            <Grid>
+                <TextBlock TextWrapping="Wrap" Width="320" Margin="10,0,10,0" FontSize="16" 
+                           Style="{StaticResource BasicTextStyle}">
+                        The app - alternatives To - helps you to find alternatives for a software.
+                <LineBreak/>
+                <LineBreak/>Some examples of using this app are:
+                <LineBreak/>- search for free alternatives for Internet Explorer on Android platform
+                <LineBreak/>- search for alternatives using a generic keyword like antivirus 
+                <LineBreak/>- search for recent open-source software on Linux 
+                <LineBreak/>- search for popular commercial software on Mac OS X
+                <LineBreak/>
+                <LineBreak/>The search results shows other platforms a particular software is available on. This will help you to decide on a common software that you can use on the multiple devices you own. For example the Lunascape browser, an alternative for, say Firefox, is available on Windows, Android, iPhone and iPad.
+                <LineBreak/>
+                <LineBreak/>Your searches can be filtered for a specific platform like Android, Windows, Linux etc., or by licence type like free, commercial or open source. The custom searches are displayed on the main screen for future use. As they are stored on your local machine, you can, however, clear them at any time.
+                <LineBreak/>
+                <LineBreak/>In order to keep the application highly responsive, only a subset of results are shown to the user.
+                <LineBreak/>
+                <LineBreak/>DISCLAIMER:
+                <LineBreak/>The search feature tries to simulate the results from alternativeTo.net but does not always guarantee the same response as on the website. The search results are to be used only for informational purpose only and neither this application nor the developer of this application is responsible for the content of the search result.
+                </TextBlock>
+            </Grid>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

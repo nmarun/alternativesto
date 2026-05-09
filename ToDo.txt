@@ -1,0 +1,6 @@
+v1
+clean up standardstyles.xaml
+app icon
+
+v2
+Cache Popular and Recent results for 24hrs and check for updates using a background task
